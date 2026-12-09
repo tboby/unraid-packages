@@ -1,4 +1,4 @@
-PACKAGES.TXT; Mon Dec  7 13:15:07 UTC 2026
+PACKAGES.TXT; Wed Dec  9 16:33:21 UTC 2026
 
 PACKAGE NAME: atuin-18.10.0-x86_64-1_unRAID.txz
 PACKAGE LOCATION: ./atuin-18.10.0-x86_64-1_unRAID.txz
@@ -238,6 +238,13 @@ PACKAGE SIZE (uncompressed): 61839314
 PACKAGE DESCRIPTION:
 atuin-18.26.0-x86_64-1_unRAID.txz: Package description not available
 
+PACKAGE NAME: atuin-18.27.0-x86_64-1_unRAID.txz
+PACKAGE LOCATION: ./atuin-18.27.0-x86_64-1_unRAID.txz
+PACKAGE SIZE (compressed): 20263784
+PACKAGE SIZE (uncompressed): 69940578
+PACKAGE DESCRIPTION:
+atuin-18.27.0-x86_64-1_unRAID.txz: Package description not available
+
 PACKAGE NAME: atuin-18.6.1-x86_64-1_unRAID.txz
 PACKAGE LOCATION: ./atuin-18.6.1-x86_64-1_unRAID.txz
 PACKAGE SIZE (compressed): 8692088
@@ -468,4 +475,11 @@ PACKAGE SIZE (compressed): 12218464
 PACKAGE SIZE (uncompressed): 43114438
 PACKAGE DESCRIPTION:
 chezmoi-2.74.2-x86_64-1_unRAID.txz: Package description not available
+
+PACKAGE NAME: chezmoi-2.75.0-x86_64-1_unRAID.txz
+PACKAGE LOCATION: ./chezmoi-2.75.0-x86_64-1_unRAID.txz
+PACKAGE SIZE (compressed): 12495052
+PACKAGE SIZE (uncompressed): 43984902
+PACKAGE DESCRIPTION:
+chezmoi-2.75.0-x86_64-1_unRAID.txz: Package description not available
 
